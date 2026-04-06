@@ -815,7 +815,235 @@ footer {
   transform: translateY(0);
 }
 
-/* ── RESPONSIVE ──────────────────────────────────────── */
+/* ── HERO PHOTO LAYOUT ───────────────────────────────── */
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+}
+.hero-text {
+  flex: 1;
+  text-align: left;
+}
+.hero-text .hero-badge-row { justify-content: flex-start; }
+.hero-text .hero-title-row { justify-content: flex-start; }
+.hero-text .hero-summary   { margin: 0 0 32px 0; text-align: left; }
+.hero-text .hero-stats     { justify-content: flex-start; }
+.hero-text .hero-cta-row   { justify-content: flex-start; }
+.hero-photo-wrap {
+  flex-shrink: 0;
+}
+.hero-photo-ring {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(135deg, var(--blue), var(--cyan), var(--teal));
+  box-shadow: 0 0 48px rgba(59,130,246,0.35);
+  animation: photo-pulse 4s ease-in-out infinite;
+}
+@keyframes photo-pulse {
+  0%,100% { box-shadow: 0 0 32px rgba(59,130,246,0.35); }
+  50%      { box-shadow: 0 0 60px rgba(6,182,212,0.5); }
+}
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 4px solid var(--bg);
+}
+
+/* ── BADGE – AWS ─────────────────────────────────────── */
+.badge-aws { background: rgba(245,158,11,0.15); color: var(--orange); border: 1px solid rgba(245,158,11,0.3); }
+
+/* ── PEOPLE SKILLS ───────────────────────────────────── */
+.people-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 56px auto 0;
+}
+.pskill-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  transition: all var(--transition);
+}
+.pskill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(59,130,246,0.12);
+  border-color: rgba(59,130,246,0.35);
+}
+.pskill-icon { font-size: 2.4rem; margin-bottom: 14px; }
+.pskill-card h3 { font-size: 1.05rem; font-weight: 800; margin-bottom: 10px; color: var(--text); }
+.pskill-card p  { font-size: 0.87rem; color: var(--text-muted); line-height: 1.65; margin-bottom: 16px; }
+.pskill-card p strong { color: var(--text); }
+.pskill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.pskill-tags span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(245,158,11,0.1);
+  color: var(--orange);
+  border: 1px solid rgba(245,158,11,0.2);
+}
+
+/* ── AGENTIC AI SECTION ──────────────────────────────── */
+#agentic-ai {
+  background: linear-gradient(180deg, var(--bg) 0%, rgba(13,24,45,0.6) 100%);
+  position: relative;
+  overflow: hidden;
+}
+#agentic-ai::before {
+  content: '';
+  position: absolute;
+  top: -200px; left: 50%;
+  transform: translateX(-50%);
+  width: 800px; height: 800px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(139,92,246,0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* AI Platform Cards */
+.ai-platform-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto 64px;
+}
+.ai-platform-card {
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  border: 1px solid var(--border);
+  transition: all var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.ai-platform-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+}
+.ai-nvidia { background: rgba(118,185,0,0.05); border-color: rgba(118,185,0,0.2); }
+.ai-nvidia::after { background: linear-gradient(90deg, #76b900, #a3d400); }
+.ai-openshift { background: rgba(238,0,0,0.05); border-color: rgba(238,0,0,0.25); }
+.ai-openshift::after { background: linear-gradient(90deg, #ee0000, #ff6b6b); }
+.ai-vmware { background: rgba(96,125,139,0.07); border-color: rgba(96,125,139,0.3); }
+.ai-vmware::after { background: linear-gradient(90deg, #607D8B, #90A4AE); }
+.ai-platform-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.25);
+}
+.ai-platform-logo {
+  margin-bottom: 18px;
+  line-height: 1.1;
+}
+.ai-logo-text {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: var(--text);
+}
+.ai-logo-sub {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.ai-platform-card h3 { font-size: 1.05rem; font-weight: 800; margin-bottom: 12px; color: var(--text); }
+.ai-platform-card p  { font-size: 0.87rem; color: var(--text-muted); line-height: 1.65; margin-bottom: 18px; }
+.ai-platform-card p strong { color: var(--text); }
+.ai-feats { display: flex; flex-wrap: wrap; gap: 6px; }
+.ai-feats span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(139,92,246,0.12);
+  color: var(--purple);
+  border: 1px solid rgba(139,92,246,0.25);
+}
+
+/* AI Tooling Grid */
+.ai-tooling-section {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.ai-tooling-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+.ai-tooling-subtitle {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 36px;
+}
+.ai-tooling-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.ai-tool-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px 22px;
+  transition: all var(--transition);
+}
+.ai-tool-card:hover {
+  border-color: rgba(139,92,246,0.35);
+  box-shadow: 0 8px 28px rgba(139,92,246,0.1);
+  transform: translateY(-3px);
+}
+.ai-tool-icon { font-size: 1.8rem; margin-bottom: 12px; }
+.ai-tool-card h4 { font-size: 0.9rem; font-weight: 800; color: var(--cyan); margin-bottom: 12px; }
+.ai-tool-card ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 7px; }
+.ai-tool-card li { font-size: 0.82rem; color: var(--text-muted); line-height: 1.5; }
+.ai-tool-card li strong { color: var(--text); font-weight: 700; }
+
+/* Hot tag variant */
+.stag-hot {
+  background: rgba(139,92,246,0.15) !important;
+  color: var(--purple) !important;
+  border-color: rgba(139,92,246,0.3) !important;
+}
+
+/* ── RESPONSIVE for new sections ─────────────────────── */
+@media (max-width: 1024px) {
+  .ai-platform-grid { grid-template-columns: 1fr; }
+  .ai-tooling-grid  { grid-template-columns: repeat(2, 1fr); }
+  .people-skills-grid { grid-template-columns: 1fr; }
+  .hero-inner { flex-direction: column-reverse; gap: 32px; }
+  .hero-text { text-align: center; }
+  .hero-text .hero-badge-row,
+  .hero-text .hero-title-row,
+  .hero-text .hero-stats,
+  .hero-text .hero-cta-row { justify-content: center; }
+  .hero-text .hero-summary { text-align: center; margin: 0 auto 32px; }
+}
+@media (max-width: 768px) {
+  .ai-tooling-grid { grid-template-columns: 1fr; }
+  .hero-photo-ring { width: 160px; height: 160px; }
+}
+
 @media (max-width: 1024px) {
   .arch-grid   { grid-template-columns: repeat(2, 1fr); }
   .cloud-grid  { grid-template-columns: repeat(2, 1fr); }

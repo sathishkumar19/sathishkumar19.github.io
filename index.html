@@ -15,6 +15,7 @@
       <li><a href="#hero">Home</a></li>
       <li><a href="#architecture">Architecture</a></li>
       <li><a href="#cloud">Cloud</a></li>
+      <li><a href="#agentic-ai">Agentic AI</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#certifications">Certifications</a></li>
@@ -31,11 +32,14 @@
       <div class="ring ring3"></div>
     </div>
     <div class="hero-content fade-in">
+      <div class="hero-inner">
+      <div class="hero-text">
       <div class="hero-badge-row">
         <span class="badge badge-togaf">TOGAF 9.2</span>
         <span class="badge badge-gcp">GCP PCA</span>
         <span class="badge badge-azure">Azure Architect</span>
         <span class="badge badge-vmware">VMware VCP</span>
+        <span class="badge badge-aws">AWS</span>
       </div>
       <h1 class="hero-name">Sathish Kumar</h1>
       <div class="hero-title-row">
@@ -73,6 +77,13 @@
         <a href="#architecture" class="cta-btn cta-primary">View Architecture Work</a>
         <a href="#experience" class="cta-btn cta-secondary">Experience Timeline</a>
       </div>
+      </div><!-- end hero-text -->
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-ring">
+          <img src="profile.jpg" alt="Sathish Kumar" class="hero-photo" />
+        </div>
+      </div>
+      </div><!-- end hero-inner -->
     </div>
   </section>
 
@@ -188,9 +199,9 @@
         <div class="cloud-logo cloud-aws">AWS</div>
         <h3>AWS Public Cloud</h3>
         <div class="cloud-dots">
-          <span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot half"></span><span class="dot"></span>
+          <span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot half"></span>
         </div>
-        <p>Solution Architect, infrastructure design, cloud migration, VMware on AWS</p>
+        <p>Landing Zone (Control Tower + AFT), AMI builds via EC2 Image Builder, Terraform multi-account automation, VPC design</p>
       </div>
       <div class="cloud-card">
         <div class="cloud-logo cloud-vmware">VM</div>
@@ -203,94 +214,232 @@
     </div>
   </section>
 
+  <!-- ── AGENTIC AI EXPERIENCE ─────────────────────────── -->
+  <section id="agentic-ai" class="section">
+    <div class="section-header">
+      <span class="section-eyebrow">Cutting Edge</span>
+      <h2 class="section-title">Agentic AI Experience</h2>
+      <p class="section-subtitle">
+        Hands-on architectural and delivery experience with enterprise Agentic AI platforms — from GPU
+        infrastructure to multi-agent orchestration frameworks and production deployments.
+      </p>
+    </div>
+
+    <!-- Platform Project Cards -->
+    <div class="ai-platform-grid">
+      <div class="ai-platform-card ai-nvidia">
+        <div class="ai-platform-logo">
+          <span class="ai-logo-text">NVIDIA</span>
+          <span class="ai-logo-sub">AI Enterprise</span>
+        </div>
+        <h3>NVIDIA AI Enterprise</h3>
+        <p>Architected and delivered <strong>NVIDIA AI Enterprise</strong> platform on VMware vSphere &amp; Tanzu PCF — enabling GPU-accelerated inference, model serving and RAG pipelines. Integrated NVIDIA NIM microservices and Triton Inference Server for multi-tenant AI workloads at enterprise scale.</p>
+        <div class="ai-feats">
+          <span>NIM Microservices</span>
+          <span>Triton Inference</span>
+          <span>GPU Cluster Design</span>
+          <span>RAG Pipelines</span>
+          <span>Multi-Tenant AI</span>
+        </div>
+      </div>
+      <div class="ai-platform-card ai-openshift">
+        <div class="ai-platform-logo">
+          <span class="ai-logo-text">OpenShift</span>
+          <span class="ai-logo-sub">AI</span>
+        </div>
+        <h3>Red Hat OpenShift AI</h3>
+        <p>Designed and deployed <strong>OpenShift AI (RHOAI)</strong> environments on-premises, integrating Model Serving (KServe/ModelMesh), Jupyter Hub for data science workbenches, and automated ML pipelines using Kubeflow Pipelines. Delivered GPU operator integration and model lifecycle management.</p>
+        <div class="ai-feats">
+          <span>KServe / ModelMesh</span>
+          <span>Kubeflow Pipelines</span>
+          <span>GPU Operator</span>
+          <span>Data Science Workbench</span>
+          <span>MLflow</span>
+        </div>
+      </div>
+      <div class="ai-platform-card ai-vmware">
+        <div class="ai-platform-logo">
+          <span class="ai-logo-text">VMware</span>
+          <span class="ai-logo-sub">Private AI</span>
+        </div>
+        <h3>VMware Private AI Foundation</h3>
+        <p>Led architecture and offering design for <strong>VMware Private AI Foundation with NVIDIA</strong> — deploying sovereign AI infrastructure within enterprise data centres. Defined reference architectures for LLM hosting, vector store integration, and private RAG deployment across air-gapped environments.</p>
+        <div class="ai-feats">
+          <span>Private AI Foundation</span>
+          <span>Sovereign AI</span>
+          <span>Vector Store (Milvus)</span>
+          <span>LLM Hosting</span>
+          <span>Air-gapped RAG</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Agentic AI Architecture Tooling -->
+    <div class="ai-tooling-section">
+      <h3 class="ai-tooling-title">Agentic AI Tooling &amp; Architectural Patterns</h3>
+      <p class="ai-tooling-subtitle">Current-generation frameworks, orchestrators and infrastructure patterns used to design and build production Agentic AI systems.</p>
+      <div class="ai-tooling-grid">
+
+        <div class="ai-tool-card">
+          <div class="ai-tool-icon">🔗</div>
+          <h4>Orchestration Frameworks</h4>
+          <ul>
+            <li><strong>LangChain / LangGraph</strong> — stateful multi-agent graphs &amp; tool-use chains</li>
+            <li><strong>AutoGen (Microsoft)</strong> — group chat multi-agent conversations</li>
+            <li><strong>CrewAI</strong> — role-based agent crews with memory &amp; delegation</li>
+            <li><strong>Semantic Kernel</strong> — enterprise-grade AI orchestration for Azure</li>
+          </ul>
+        </div>
+
+        <div class="ai-tool-card">
+          <div class="ai-tool-icon">🧠</div>
+          <h4>LLM &amp; Inference Layer</h4>
+          <ul>
+            <li><strong>NVIDIA NIM</strong> — containerised LLM microservices (GPU-optimised)</li>
+            <li><strong>vLLM</strong> — high-throughput LLM serving on OpenShift/K8s</li>
+            <li><strong>Ollama</strong> — lightweight local model serving</li>
+            <li><strong>OpenAI / Azure OpenAI</strong> — managed GPT-4o API integration</li>
+          </ul>
+        </div>
+
+        <div class="ai-tool-card">
+          <div class="ai-tool-icon">🗄️</div>
+          <h4>RAG &amp; Memory Layer</h4>
+          <ul>
+            <li><strong>Milvus / Weaviate</strong> — vector databases for enterprise RAG</li>
+            <li><strong>pgvector</strong> — PostgreSQL-native embeddings store</li>
+            <li><strong>LlamaIndex</strong> — data framework for RAG pipelines</li>
+            <li><strong>Redis / Elasticsearch</strong> — hybrid semantic + keyword search</li>
+          </ul>
+        </div>
+
+        <div class="ai-tool-card">
+          <div class="ai-tool-icon">🏗️</div>
+          <h4>Infrastructure &amp; Platform</h4>
+          <ul>
+            <li><strong>Kubernetes + GPU Operator</strong> — GPU scheduling &amp; isolation</li>
+            <li><strong>KServe / ModelMesh</strong> — serverless model serving on K8s</li>
+            <li><strong>MLflow</strong> — experiment tracking &amp; model registry</li>
+            <li><strong>Argo Workflows</strong> — ML pipeline orchestration</li>
+          </ul>
+        </div>
+
+        <div class="ai-tool-card">
+          <div class="ai-tool-icon">🔒</div>
+          <h4>Enterprise AI Governance</h4>
+          <ul>
+            <li><strong>Guardrails / NeMo Guardrails</strong> — LLM safety &amp; policy</li>
+            <li><strong>Responsible AI frameworks</strong> — bias detection, audit trails</li>
+            <li><strong>Private AI patterns</strong> — data residency &amp; air-gapping</li>
+            <li><strong>RBAC &amp; namespacing</strong> — multi-tenant AI platform isolation</li>
+          </ul>
+        </div>
+
+        <div class="ai-tool-card">
+          <div class="ai-tool-icon">📐</div>
+          <h4>Architecture Patterns</h4>
+          <ul>
+            <li><strong>Tool-augmented agents</strong> — function calling &amp; MCP integration</li>
+            <li><strong>ReAct &amp; Plan-and-Execute</strong> — reasoning loop patterns</li>
+            <li><strong>Multi-agent supervisor</strong> — hierarchical agent orchestration</li>
+            <li><strong>Agentic RAG</strong> — adaptive retrieval with iterative reasoning</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
   <!-- ── HANDS-ON SKILLS ────────────────────────────────── -->
   <section id="skills" class="section">
     <div class="section-header">
       <span class="section-eyebrow">Hands-on</span>
-      <h2 class="section-title">Technical Skills</h2>
-      <p class="section-subtitle">Deep practical experience across infrastructure, automation and DevOps tooling.</p>
+      <h2 class="section-title">Skills &amp; Competencies</h2>
+      <p class="section-subtitle">Deep practical experience across infrastructure, cloud, AI platforms, leadership and stakeholder management.</p>
     </div>
+
+    <!-- Technical Skill Bars -->
     <div class="skills-layout">
       <div class="skills-bars">
         <div class="skill-row">
-          <div class="skill-info">
-            <span class="skill-name">Kubernetes Administration</span>
-            <span class="skill-pct">95%</span>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-fill" data-pct="95"></div>
-          </div>
+          <div class="skill-info"><span class="skill-name">Kubernetes / OpenShift Administration</span><span class="skill-pct">95%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="95"></div></div>
         </div>
         <div class="skill-row">
-          <div class="skill-info">
-            <span class="skill-name">Infrastructure as Code (ARM / Terraform)</span>
-            <span class="skill-pct">92%</span>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-fill" data-pct="92"></div>
-          </div>
+          <div class="skill-info"><span class="skill-name">Infrastructure as Code (ARM / Terraform / Bicep)</span><span class="skill-pct">92%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="92"></div></div>
         </div>
         <div class="skill-row">
-          <div class="skill-info">
-            <span class="skill-name">Linux / Windows Administration</span>
-            <span class="skill-pct">95%</span>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-fill" data-pct="95"></div>
-          </div>
+          <div class="skill-info"><span class="skill-name">Linux / Windows Administration</span><span class="skill-pct">95%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="95"></div></div>
         </div>
         <div class="skill-row">
-          <div class="skill-info">
-            <span class="skill-name">Azure DevOps</span>
-            <span class="skill-pct">90%</span>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-fill" data-pct="90"></div>
-          </div>
+          <div class="skill-info"><span class="skill-name">Azure DevOps &amp; CI/CD Pipelines</span><span class="skill-pct">90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="90"></div></div>
         </div>
         <div class="skill-row">
-          <div class="skill-info">
-            <span class="skill-name">Desired State Configuration</span>
-            <span class="skill-pct">88%</span>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-fill" data-pct="88"></div>
-          </div>
+          <div class="skill-info"><span class="skill-name">AWS — Landing Zone, AMI Builds, Terraform</span><span class="skill-pct">85%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="85"></div></div>
         </div>
         <div class="skill-row">
-          <div class="skill-info">
-            <span class="skill-name">Git / JSON / YAML</span>
-            <span class="skill-pct">93%</span>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-fill" data-pct="93"></div>
-          </div>
+          <div class="skill-info"><span class="skill-name">Agentic AI &amp; LLM Platform Architecture</span><span class="skill-pct">88%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="88"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-info"><span class="skill-name">Client Management &amp; Stakeholder Engagement</span><span class="skill-pct">92%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="92" style="background: linear-gradient(90deg, var(--orange), #f97316);"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-info"><span class="skill-name">Mentoring &amp; Team Leadership</span><span class="skill-pct">90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="90" style="background: linear-gradient(90deg, var(--purple), #a78bfa);"></div></div>
         </div>
       </div>
       <div class="skills-tags-col">
         <h3 class="skills-tags-title">Tools &amp; Technologies</h3>
         <div class="skills-tags">
-          <span class="stag">Docker</span>
+          <span class="stag stag-hot">Agentic AI</span>
+          <span class="stag stag-hot">LangChain / LangGraph</span>
+          <span class="stag stag-hot">NVIDIA AI Enterprise</span>
+          <span class="stag">Docker / Podman</span>
           <span class="stag">Kubernetes</span>
-          <span class="stag">OpenShift</span>
+          <span class="stag">OpenShift AI</span>
           <span class="stag">Terraform</span>
           <span class="stag">ARM / Bicep</span>
-          <span class="stag">Ansible</span>
           <span class="stag">Azure DevOps</span>
-          <span class="stag">Git</span>
-          <span class="stag">Helm</span>
+          <span class="stag">AWS Landing Zone</span>
+          <span class="stag">AMI Builder</span>
+          <span class="stag">Git / Helm</span>
           <span class="stag">VMware vSphere</span>
-          <span class="stag">Open Stack</span>
+          <span class="stag">OpenStack</span>
           <span class="stag">Linux</span>
           <span class="stag">PowerShell</span>
-          <span class="stag">Bash</span>
-          <span class="stag">YAML / JSON</span>
           <span class="stag">Python</span>
           <span class="stag">NGINX</span>
           <span class="stag">NSX</span>
-          <span class="stag">NVIDIA AI</span>
-          <span class="stag">Redhat OpenShift</span>
+          <span class="stag">AutoGen / CrewAI</span>
         </div>
+      </div>
+    </div>
+
+    <!-- Soft Skills / People Skills Cards -->
+    <div class="people-skills-grid">
+      <div class="pskill-card">
+        <div class="pskill-icon">🤝</div>
+        <h3>Client Management</h3>
+        <p>20+ years managing senior stakeholders, RFP/RFI responses, pre-sales engagements and CxO-level presentations across KPMG, DXC, Kyndryl clients globally. Skilled at translating complex technical architecture into business value.</p>
+        <div class="pskill-tags"><span>CxO Engagement</span><span>Pre-Sales</span><span>RFP/RFI</span><span>Stakeholder Mgmt</span></div>
+      </div>
+      <div class="pskill-card">
+        <div class="pskill-icon">🎯</div>
+        <h3>Mentoring &amp; Leadership</h3>
+        <p>Passionate about growing the next generation of architects and engineers. Structured onboarding, architecture review boards, pair design sessions, brown-bags on cloud-native and AI topics. Led teams of 5–15 engineers across multi-country delivery.</p>
+        <div class="pskill-tags"><span>Architecture Reviews</span><span>Tech Coaching</span><span>Team Building</span><span>Cross-Cultural</span></div>
+      </div>
+      <div class="pskill-card">
+        <div class="pskill-icon">☁️</div>
+        <h3>AWS — Recent Deep Dive</h3>
+        <p>Hands-on delivery of <strong>AWS Landing Zone</strong> using Control Tower &amp; AFT (Account Factory for Terraform), custom <strong>AMI builds</strong> via EC2 Image Builder, and full IaC automation with <strong>Terraform</strong> modules across multi-account environments.</p>
+        <div class="pskill-tags"><span>AWS Landing Zone</span><span>Control Tower</span><span>AMI / EC2 Image Builder</span><span>Terraform AFT</span><span>Multi-Account</span></div>
       </div>
     </div>
   </section>
