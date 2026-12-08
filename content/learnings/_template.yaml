@@ -1,0 +1,8 @@
+# Copy to content/learnings/<yyyy-mm>-<slug>.yaml (files starting with _ are ignored)
+title: What I learned about X
+date: 2026-12
+summary: Two or three sentences with the key insight.
+tags: [Agentic AI]
+link: https://...              # optional: blog post, notes repo, talk, course
+linkedin_post: |-              # optional draft post; appears in build/linkedin.md
+  ...

@@ -1,0 +1,13 @@
+title: AMI Factory & Internal Developer Portal
+date: 2025-06
+kind: Case Study
+summary: >-
+  Cross-account golden-image factory and self-service developer portal for a large European
+  shipping client — security-hardened AMIs delivered through policy-gated pipelines.
+highlights:
+  - Cross-account **EC2 Image Builder** framework enforcing global security compliance and OS hardening
+  - Modular PowerShell/Python deployment and **Azure DevOps YAML pipelines** with vulnerability gates and multi-region distribution
+  - "**Port.io** Internal Developer Portal exposing one-click golden-path actions over AWS and Azure DevOps workflows"
+tags: [AWS, EC2 Image Builder, Azure DevOps, Port.io, Platform Engineering]
+links: {}
+resume: false   # already covered under Kyndryl experience

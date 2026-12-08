@@ -1,0 +1,19 @@
+{
+  "name": "sathishkumar19.github.io",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:site": "node src/build.mjs --no-pdf",
+    "serve": "node src/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.1",
+    "js-yaml": "^5.5.1",
+    "pdf-lib": "^1.17.1",
+    "playwright": "^1.65.2"
+  }
+}

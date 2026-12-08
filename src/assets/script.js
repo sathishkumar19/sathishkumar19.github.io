@@ -32,7 +32,7 @@ const revealObserver = new IntersectionObserver((entries) => {
   });
 }, observerOptions);
 
-document.querySelectorAll('.reveal, .arch-card, .cloud-card, .cert-card, .stat-card, .timeline-item').forEach(el => {
+document.querySelectorAll('.reveal, .arch-card, .cloud-card, .cert-card, .stat-card, .timeline-item, .project-card, .learning-item').forEach(el => {
   el.classList.add('reveal');
   revealObserver.observe(el);
 });

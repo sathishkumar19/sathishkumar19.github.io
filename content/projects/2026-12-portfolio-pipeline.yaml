@@ -1,0 +1,15 @@
+title: Portfolio-as-Code Pipeline
+date: 2026-12
+kind: Open Source
+summary: >-
+  This site, my resume PDF and my LinkedIn copy are generated from a single YAML source and
+  published by GitHub Actions — every update is reviewed as a pull request with a preview build.
+highlights:
+  - Single source of truth in YAML → static site, 2-page A4 resume (Playwright) and LinkedIn copy pack
+  - CI guardrails — fails the build if the resume exceeds two pages or LinkedIn character limits
+  - GitHub Pages deployment on merge; Claude Code skill drafts new entries for review
+tags: [GitHub Actions, Node.js, Playwright, Docs-as-Code]
+links:
+  github: https://github.com/sathishkumar19/sathishkumar19.github.io
+  demo: https://sathishkumar19.github.io/
+resume: false

@@ -1,0 +1,14 @@
+# Copy to content/projects/<yyyy-mm>-<slug>.yaml (files starting with _ are ignored)
+title: Project title
+date: 2026-12                  # YYYY-MM — newest shows first
+kind: Open Source              # Open Source | Case Study | Lab | Talk
+summary: One or two sentences on the problem and outcome.
+highlights:                    # 2–4 bullets, outcome-first, **bold** allowed
+  - What you built and why it matters
+tags: [Kubernetes, Terraform]
+links:                         # any of: github, demo, article, video
+  github: https://github.com/sathishkumar19/repo
+resume: false                  # true → listed under "Selected Projects" on the PDF (keep to ≤3)
+resume_bullet: Short one-line version for the resume
+linkedin_post: |-              # optional draft post; appears in build/linkedin.md
+  ...

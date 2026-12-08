@@ -1,0 +1,244 @@
+# ═══════════════════════════════════════════════════════════════════
+#  SINGLE SOURCE OF TRUTH — website, resume PDF and LinkedIn copy are
+#  all generated from this file + content/projects/*.yaml + content/learnings/*.yaml
+#
+#  Conventions
+#   • **text**  → bold on site/resume, plain on LinkedIn
+#   • {years}   → total years of experience, computed from career_start
+#   • resume: false on any bullet/item hides it from the PDF only (keeps it on the site)
+#   • The resume MUST fit in 2 A4 pages — `npm run build` fails otherwise.
+# ═══════════════════════════════════════════════════════════════════
+
+basics:
+  name: S. Sathish Kumar
+  short_name: Sathish Kumar
+  initials: SK
+  title: Senior Software & Cloud Architect
+  title_items: [Sr. Software Architect, Cloud Architect, AI Platform Engineering]
+  career_start: 2000-11
+  location: Bangalore, India
+  phone: "+91 97411 33800"
+  email: sathishkumar19@gmail.com
+  linkedin: https://www.linkedin.com/in/ssathishk/
+  github: https://github.com/sathishkumar19
+  website: https://sathishkumar19.github.io/
+  photo: profile.jpg
+
+  # Website hero + resume "Profile" section
+  summary: >-
+    Senior Cloud & Software Architect with **{years}+ years** across enterprise infrastructure,
+    multi-cloud platforms and AI platform engineering. **TOGAF 9.2** and **Google Cloud Professional
+    Cloud Architect** certified, with a development-oriented approach to enterprise, data and
+    technical architecture. At Kyndryl, I lead offering development for **Private AI, Generative AI
+    and Edge platforms** with NVIDIA, Red Hat and VMware, and advise global clients on **AWS, Azure
+    and Internal Developer Platforms** — turning technology vision into delivered outcomes, on time
+    and within budget.
+
+# ── LinkedIn-only copy (character limits are validated at build time) ──
+linkedin:
+  headline: >-
+    Senior Software & Cloud Architect | Private & Agentic AI Platforms (NVIDIA, OpenShift AI, VMware)
+    | Platform Engineering & DevSecOps | Azure · AWS · GCP | TOGAF
+  about: |-
+    I design platforms that let enterprises adopt cloud and AI safely, at scale, and with real business outcomes.
+
+    Across {years}+ years, I have grown from Unix and VMware administration to architecting multi-cloud estates and enterprise AI platforms — a path that keeps my architecture grounded in hands-on engineering.
+
+    What I do today at Kyndryl
+    • Lead architect for AI and platform offerings co-developed with NVIDIA, Red Hat, VMware and Microsoft — VMware Private AI Foundation, Red Hat OpenShift AI, NVIDIA AI Enterprise, Generative AI and Edge platforms.
+    • Consulting architect for global clients on AWS, Azure and Platform Engineering — landing zones, image factories, DevSecOps pipelines and Internal Developer Portals with "golden path" self-service.
+
+    Where I add value
+    • Cloud architecture & governance — landing zones, policy, hub-spoke networking, HA/DR and migration strategy across Azure, AWS and Google Cloud.
+    • AI platforms — GPU sizing, NVIDIA NIM / NeMo, OpenShift AI, MLOps & LLMOps (inference, fine-tuning, RAG), LangChain/LangGraph and MCP-based agentic patterns.
+    • Platform engineering & DevSecOps — Terraform, Ansible, Azure DevOps, GitHub Actions, GitLab CI, Port.io and Backstage.
+    • Leadership — CTO/Director-level stakeholder management, partner engagements, pre-sales and mentoring architects and engineers.
+
+    Certifications: TOGAF 9.2 · Google Professional Cloud Architect · Architecting Microsoft Azure Solutions · VMware VCP 5.5. Currently pursuing a Master's in Artificial Intelligence & Machine Learning.
+
+    Portfolio & resume: https://sathishkumar19.github.io/
+  # Shown in the LinkedIn "Skills" section suggestion (LinkedIn allows up to 100; top 5 can be pinned)
+  top_skills: [Cloud Architecture, Enterprise Architecture, Generative AI, Platform Engineering, Kubernetes]
+
+# ── Resume sidebar + website tag cloud ─────────────────────────────
+skill_groups:
+  - name: AI Platforms
+    items: [NVIDIA AI Enterprise · NIM · NeMo, Red Hat OpenShift AI, VMware Private AI Foundation, GPU sizing & platform setup, "MLOps / LLMOps — inference, fine-tuning, RAG", LangChain · LangGraph · MCP]
+  - name: Cloud
+    items: ["Azure — Landing Zones, Policy, AKS, ARO, Hub-Spoke", "AWS — Control Tower, AFT, EC2 Image Builder, EKS, IAM, KMS", "Google Cloud — GKE, Anthos, Cloud Run, GCE"]
+  - name: Kubernetes & Containers
+    items: [AKS · EKS · GKE · OpenShift · Tanzu, Helm · Docker, Cluster & workload design, Sidecar & service-mesh patterns]
+  - name: DevSecOps & Platform Engineering
+    items: [Terraform · Ansible · Bicep/ARM, Azure DevOps · GitHub Actions · GitLab CI, "SAST/DAST, artifact promotion", Port.io · Backstage · Golden Paths]
+  - name: Languages & OS
+    items: [Python · PowerShell · Bash · SQL · YAML, Linux / Unix / Windows administration]
+  - name: Leadership
+    items: [CTO / Director stakeholder management, Partner technical engagements, Pre-sales · RFP / RFI, Mentoring & technology guilds]
+
+# ── Website: Architecture Expertise cards ──────────────────────────
+expertise:
+  - { icon: "🤖", title: Agentic & Generative AI Platforms, text: "Enterprise AI platforms on NVIDIA AI Enterprise, OpenShift AI and VMware Private AI — GPU sizing, model serving, RAG and agentic patterns.", tags: [NVIDIA AI, Private AI, RAG] }
+  - { icon: "⚙", title: Edge Platform Solutions & IoT, text: "Design and delivery of edge computing platforms and IoT/AI analytics workloads on hybrid infrastructure.", tags: [Edge, IoT, Hybrid] }
+  - { icon: "🔄", title: DevOps & Platform Engineering, text: "End-to-end delivery from IaC to GitOps — Azure DevOps, GitHub Actions, OpenShift and Internal Developer Portals with golden paths.", tags: [DevSecOps, GitOps, IDP] }
+  - { icon: "📚", title: Cloud Governance, text: "Guardrails, policy frameworks, cost management and compliance across multi-tenant, multi-cloud estates.", tags: [Policy, Compliance, FinOps] }
+  - { icon: "🌎", title: Landing Zone Design, text: "Secure, scalable landing zones on Azure, AWS and GCP — network topology, identity and governance foundations.", tags: [Azure LZ, AWS LZ, GCP] }
+  - { icon: "🖧", title: Cloud Native Design Patterns, text: "Microservices, event-driven, serverless and container-first architectures on public and hybrid cloud.", tags: [Microservices, Serverless, Containers] }
+  - { icon: "🧠", title: AI & ML Platforms, text: "Platform architecture for AI/ML workloads — data pipelines, model serving, MLOps and LLMOps at scale.", tags: [MLOps, LLMOps, AI/ML] }
+  - { icon: "🏢", title: Enterprise Architecture, text: "TOGAF-aligned enterprise, data and technical architecture — from capability roadmaps to N-tier solution design.", tags: [TOGAF, Roadmaps, N-Tier] }
+  - { icon: "⚡", title: HA / DR & Migration Strategy, text: "High availability, disaster recovery and migration architecture — RTO/RPO design, multi-region failover and business continuity.", tags: [HA/DR, RTO/RPO, Migration] }
+
+# ── Website: Cloud Profile cards (level 1–5, .5 allowed) ───────────
+platforms:
+  - { logo: Az,  style: azure,  name: Microsoft Azure,        level: 5,   text: "Landing Zones, governance, DevOps, automation platforms and solution delivery" }
+  - { logo: AWS, style: aws,    name: Amazon Web Services,    level: 4.5, text: "Landing Zone (Control Tower + AFT), EC2 Image Builder AMI factory, multi-account Terraform, VPC design" }
+  - { logo: GCP, style: gcp,    name: Google Cloud,           level: 4.5, text: "Professional Cloud Architect — GKE, Anthos, migration and hybrid modernization" }
+  - { logo: K8s, style: k8s,    name: Kubernetes,             level: 5,   text: "OpenShift, AKS, EKS, GKE, Tanzu — cluster design, workload orchestration, platform engineering" }
+  - { logo: IaC, style: iac,    name: Infrastructure as Code, level: 4.5, text: "Terraform, Ansible, Bicep/ARM and pipeline-driven, policy-checked infrastructure delivery" }
+  - { logo: VM,  style: vmware, name: VMware & Red Hat,       level: 4.5, text: "Private cloud hosting, VMware Private AI, Tanzu, vSphere, NSX, OpenShift — VCP 5.5 certified" }
+
+# ── Website: Agentic AI section ────────────────────────────────────
+ai_platforms:
+  - style: nvidia
+    logo: [NVIDIA, AI Enterprise]
+    title: NVIDIA AI Enterprise
+    text: "Architected the **NVIDIA AI Enterprise** offering on VMware vSphere and Tanzu — GPU-accelerated inference, model serving and RAG pipelines with NVIDIA NIM microservices and Triton Inference Server for multi-tenant enterprise AI."
+    features: [NIM Microservices, Triton Inference, GPU Cluster Design, RAG Pipelines, Multi-Tenant AI]
+  - style: openshift
+    logo: [OpenShift, AI]
+    title: Red Hat OpenShift AI
+    text: "Designed **OpenShift AI (RHOAI)** environments on-premises — KServe/ModelMesh model serving, data-science workbenches and Kubeflow pipelines, with GPU Operator integration and model lifecycle management. Announced at Red Hat Summit."
+    features: [KServe / ModelMesh, Kubeflow Pipelines, GPU Operator, Data Science Workbench, MLflow]
+  - style: vmware
+    logo: [VMware, Private AI]
+    title: VMware Private AI Foundation
+    text: "Led architecture and offering design for **VMware Private AI Foundation with NVIDIA** — sovereign AI inside enterprise data centers, with reference architectures for LLM hosting, vector stores and private RAG in air-gapped environments."
+    features: [Private AI Foundation, Sovereign AI, Vector Store (Milvus), LLM Hosting, Air-gapped RAG]
+
+ai_tooling:
+  - { icon: "🔗", title: Orchestration Frameworks, items: ["**LangChain / LangGraph** — stateful multi-agent graphs & tool use", "**AutoGen** — multi-agent conversations", "**CrewAI** — role-based agent crews with memory & delegation", "**Semantic Kernel** — enterprise AI orchestration on Azure"] }
+  - { icon: "🧠", title: LLM & Inference Layer, items: ["**NVIDIA NIM** — GPU-optimized LLM microservices", "**vLLM** — high-throughput serving on OpenShift/K8s", "**Ollama** — lightweight local model serving", "**Azure OpenAI** — managed model APIs"] }
+  - { icon: "🗄️", title: RAG & Memory Layer, items: ["**Milvus / Weaviate** — vector databases for enterprise RAG", "**pgvector** — PostgreSQL-native embeddings", "**LlamaIndex** — data framework for RAG", "**Redis / Elasticsearch** — hybrid semantic + keyword search"] }
+  - { icon: "🏗️", title: Infrastructure & Platform, items: ["**Kubernetes + GPU Operator** — GPU scheduling & isolation", "**KServe / ModelMesh** — serverless model serving", "**MLflow** — experiment tracking & registry", "**Argo Workflows** — ML pipeline orchestration"] }
+  - { icon: "🔒", title: Enterprise AI Governance, items: ["**NeMo Guardrails** — LLM safety & policy", "**Responsible AI** — bias detection, audit trails", "**Private AI patterns** — data residency & air-gapping", "**RBAC & namespacing** — multi-tenant isolation"] }
+  - { icon: "📐", title: Architecture Patterns, items: ["**Tool-augmented agents** — function calling & MCP", "**ReAct & Plan-and-Execute** — reasoning loops", "**Multi-agent supervisor** — hierarchical orchestration", "**Agentic RAG** — adaptive, iterative retrieval"] }
+
+# ── Website: skills section ────────────────────────────────────────
+skill_bars:
+  - { name: Kubernetes / OpenShift Platforms, pct: 95 }
+  - { name: Infrastructure as Code (Terraform / Ansible / Bicep), pct: 92 }
+  - { name: Linux / Windows Administration, pct: 95 }
+  - { name: Azure DevOps, GitHub Actions & CI/CD, pct: 90 }
+  - { name: "AWS — Landing Zone, AMI Factory, Terraform", pct: 85 }
+  - { name: Agentic AI & LLM Platform Architecture, pct: 88 }
+  - { name: Client Management & Stakeholder Engagement, pct: 92, color: orange }
+  - { name: Mentoring & Team Leadership, pct: 90, color: purple }
+
+tools:
+  hot: [Agentic AI, LangChain / LangGraph, NVIDIA AI Enterprise, MCP]
+  other: [Kubernetes, OpenShift AI, Docker / Podman, Helm, Terraform, Ansible, ARM / Bicep, Azure DevOps, GitHub Actions, GitLab CI, AWS Control Tower, EC2 Image Builder, Port.io, Backstage, VMware vSphere, Tanzu, OpenStack, Linux, PowerShell, Python, AutoGen / CrewAI]
+
+people_skills:
+  - { icon: "🤝", title: Client Management, text: "{years}+ years engaging senior stakeholders — RFP/RFI responses, pre-sales and CTO/Director-level presentations for KPMG, DXC and Kyndryl clients worldwide, translating complex architecture into business value.", tags: [CxO Engagement, Pre-Sales, RFP/RFI, Stakeholder Mgmt] }
+  - { icon: "🎯", title: Mentoring & Leadership, text: "Growing the next generation of architects and engineers through onboarding, architecture review boards, pair design sessions and technology guilds. Led teams of 5–15 engineers across multi-country delivery.", tags: [Architecture Reviews, Tech Coaching, Team Building, Cross-Cultural] }
+  - { icon: "☁️", title: AWS — Recent Deep Dive, text: "Hands-on delivery of **AWS Landing Zones** with Control Tower and Account Factory for Terraform (AFT), an **AMI factory** on EC2 Image Builder, and **Terraform** automation across multi-account environments.", tags: [AWS Landing Zone, Control Tower, EC2 Image Builder, Terraform AFT] }
+
+# ── Experience (newest first) ──────────────────────────────────────
+# breakdown: website-only role mix rings. groups: optional sub-headings with bullets.
+experience:
+  - company: Kyndryl
+    role: Senior Software Architect & Consulting Architect
+    linkedin_roles: [Consulting Architect — Kyndryl Consult, Software Architect — CTO Office]
+    start: 2022-02
+    end: present
+    location: Bangalore, India
+    summary: "Lead architect for global AI and platform offerings in the CTO Office, and consulting architect for AWS, Azure and Platform Engineering engagements with worldwide clients."
+    tags: [NVIDIA AI, OpenShift AI, VMware Private AI, AWS, Azure, Platform Engineering]
+    breakdown: { Architecture: 40, Hands On: 30, Product Dev: 30 }
+    groups:
+      - name: CTO Office — Offering Development
+        bullets:
+          - "Lead architect for Kyndryl's AI and platform offerings, co-developed as **design partner** with **NVIDIA, Red Hat, VMware and Microsoft** — reference architectures, use cases, automation assets, costing models and Day-2 operating strategies."
+          - "**VMware Private AI Foundation with NVIDIA** — offering featured in VMware keynote sessions; **Red Hat OpenShift AI** — announced at Red Hat Summit; **NVIDIA AI Enterprise** — earned partner recognition for Kyndryl."
+          - "Architected **Generative AI** solutions on NVIDIA and OpenShift AI, an **Edge platform** portfolio (platform, network and edge applications on Tanzu) and **IoT / AI-ML analytics at the edge** with VMware and Azure."
+      - name: Kyndryl Consult — Client Engagements
+        bullets:
+          - "Advise Director- and CTO-level stakeholders across worldwide accounts to accelerate cloud adoption and strengthen client delivery."
+          - "**AMI Factory — large European shipping client:** architected a cross-account **EC2 Image Builder** framework enforcing global security compliance and OS hardening, deployed through modular PowerShell/Python and **Azure DevOps YAML pipelines** with automated vulnerability gates and multi-region distribution."
+          - "Integrated **Port.io** as an **Internal Developer Portal**, turning complex AWS and Azure DevOps workflows into one-click **golden-path** self-service actions for developers."
+          - text: "Delivered **AWS Landing Zones** with Control Tower and Account Factory for Terraform (AFT) and reusable Terraform modules for multi-account automation."
+            resume: false
+
+  - company: DXC Technology
+    role: Cloud Architect — Multi-Cloud
+    start: 2021-07
+    end: 2022-01
+    location: Bangalore, India
+    summary: "Multi-cloud and hybrid architecture across Google Cloud and Azure — migration, platform design and product evaluation engagements."
+    tags: [GCP, Azure, Multi-Cloud, Hybrid]
+    breakdown: { Architecture: 40, Hands On: 25, Consulting/RFP: 35 }
+    bullets:
+      - "Architected **multi-cloud and hybrid** solutions on **Google Cloud and Azure**, covering migration, platform design and product evaluation for enterprise clients."
+
+  - company: KPMG International
+    role: Technical Product Owner & Cloud Architect — Azure
+    linkedin_roles: [Technical Product Owner — Automation Platforms, Cloud Architect — Azure]
+    start: 2020-01
+    end: 2021-06
+    location: Netherlands
+    summary: "Product ownership of Azure automation platforms and cloud architecture for KPMG's cloud adoption and modernization programs."
+    tags: [Azure, DevOps, Automation, Product Ownership]
+    breakdown: { Architecture: 30, Hands On: 15, Leadership: 20, Product Mgmt: 35 }
+    bullets:
+      - "Drove **automation as a product** for cloud adoption, cloud-native and modernization programs aligned to the enterprise's strategic vision."
+      - "Implemented **cloud governance** across a multi-tenant Azure estate — **hub-spoke networking**, management-group design, **Azure Policy / Blueprints** and Security Center for desired-state compliance."
+      - "Designed the **Azure DevOps toolchain** — hosted-agent strategy, trunk-based branching and artifact management for CI/CD with Agile practices."
+      - "Introduced **blue-green and ring deployment** release strategies matched to the application landscape and availability needs."
+      - "Championed automation and modernization through a global **Cloud University** program, run four times a year with stakeholders worldwide."
+
+  - company: DXC Technology
+    formerly: HP / HPE
+    role: Solution Architect — Cloud & Infrastructure
+    progression: "Unix Administrator → Delivery Lead, Hosting Platforms → Technical Architect, Private Cloud → Solution Architect (Azure, AWS, VMware)"
+    linkedin_roles: [Solution Architect — Cloud & Infrastructure, Technical Architect — Private Cloud Hosting, Delivery Lead — Hosting Platforms, Unix System Administrator]
+    start: 2006-07
+    end: 2019-12
+    location: Bangalore, India & Netherlands
+    summary: "13-year progression from Unix administration to solution architecture across Azure, AWS, VMware and OpenStack private cloud."
+    tags: [Azure, AWS, VMware, OpenStack, OpenShift, Linux]
+    breakdown: { Architecture: 40, Hands On: 40, Stakeholder: 20 }
+    bullets:
+      - "Modernized banking applications onto **Google Cloud and Azure** using IaaS, containers, PaaS and cloud networking; designed a single pane of management with **Anthos, GKE and service mesh**."
+      - "Designed and implemented **OpenShift and AKS** container platforms for government and large retail clients, moving monoliths to **microservices** — including networking, ingress and persistent storage."
+      - "Delivered a **VMware-based private cloud** offering for IaaS/PaaS services using Agile development, and defined Linux/Windows SOE with **Ansible** configuration management."
+      - text: "Led hosting-platform delivery for VMware and Linux/Unix estates and administered enterprise servers and storage."
+        resume: false
+
+  - company: IBM India
+    role: Unix System Administrator
+    start: 2005-11
+    end: 2006-06
+    location: Bangalore, India
+    summary: "Enterprise server support for HP-UX, AIX and Linux."
+    tags: [HP-UX, AIX, Linux]
+    bullets: []
+
+  - company: HCL Infosystems
+    role: Systems Administrator
+    start: 2000-11
+    end: 2005-06
+    location: Coimbatore & Trichy, India
+    summary: "Systems and network administration for Linux, Windows NT/2000, HP-UX, Solaris, L2 switches and routers."
+    tags: [Linux, Windows, Solaris, Networking]
+    bullets: []
+
+# ── Certifications (badge: togaf|gcp|azure|vmware|aws|default) ─────
+certifications:
+  - { name: TOGAF 9.2 Certified, issuer: The Open Group, badge: togaf, code: TOGAF, detail: "Enterprise Architecture Framework" }
+  - { name: Professional Cloud Architect, issuer: Google Cloud, badge: gcp, code: GCP, detail: "Google Cloud — professional-level certification" }
+  - { name: Architecting Microsoft Azure Solutions, issuer: Microsoft, badge: azure, code: Az, detail: "Exams 70-534 & 70-535" }
+  - { name: VMware Certified Professional (VCP 5.5), issuer: VMware, badge: vmware, code: VM, detail: "vSphere data-center virtualization" }
+
+education:
+  - { degree: "Master's in Artificial Intelligence & Machine Learning", school: Woolf University (via Scaler), dates: 2025 – present, note: In progress }
+  - { degree: Bachelor of Computer Applications, school: Madurai Kamaraj University (DDE), dates: 2006 – 2008 }
+  - { degree: Diploma in Instrumentation & Control Engineering, school: "Directorate of Technical Education, Tamil Nadu", dates: 1997 – 2000 }
